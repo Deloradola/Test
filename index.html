@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAX PC</title>
+    <link rel="stylesheet" href="MAIN.css">
+</head>
+
+
+
+<header>
+  <p>
+    <a href="profile.html">
+         <img src="" alt="">
+       CART
+    </a>
+    
+  </p>
+  <h1>
+    MAX PC
+  </h1>
+  
+  <nav>
+    <a href="Main.html">HOME</a>
+    <a href="About.html">ABOUT</a>
+    <a href="Contact.html">CONTACT</a>
+    <label for="search">Search</label>
+    <input type="text" name="search" id="search" placeholder="Search">
+    
+  </nav>
+  
+  
+  
+</header>
+
+
+
+
+<main>
+  <section class="filter-panel" aria-label="Product Filters">
+    <input type="checkbox" id="filter-toggle"/>
+    <label for="filter-toggle" class="filter-toggle-label" tabindex="0" aria-controls="filters" aria-expanded="false"><span class="glyphicon glyphicon-list"></span>Filter Products</label>
+    <form class="filters" id="filters">
+     
+      <fieldset>
+        <legend>Price Range</legend>
+        <label for="price-range-up-to">Up to ₱<span id="price-value">100</span></label>
+        <input type="range" id="price-range-up-to" name="price-range" min="10000" max="100000" step="10" value="10000"
+          oninput="document.getElementById('price-value').textContent = this.value" />
+      </fieldset>
+      
+    </form>
+  </section>
+</main>
+
+
+
+
+
+<body>
+<div id="container">
+  
+
+
+</div>
+   <script src="SearchBar.js"></script>
+  
+</body>
+
+
+
+
+<footer>
+    2025 
+</footer>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

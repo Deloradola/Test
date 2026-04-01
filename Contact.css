@@ -1,0 +1,25 @@
+.contact-style {
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;  
+    align-items: center;    
+    height: 100vh;           
+    text-align: center;
+    font-size: x-large;
+    border: 10px solid black;   /* border around the whole contact box */
+    padding: 20px;             /* spacing so content doesn't touch border */
+    border-radius: 10px;       /* optional clean rounded edges */
+    box-sizing: border-box;    /* ensures border doesn't break the layout */
+}
+
+
+
+#submit
+{
+   width: 98px;
+  margin-top: 20px;
+  
+} 
+
+
+    

@@ -1,0 +1,88 @@
+.about-page {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;  
+    align-items: center;      
+    height: 100vh;
+    text-align: center;
+    font-size: xx-large;
+    
+}
+
+.about-Text {
+    margin-top: 50px;
+    width: 800px;             
+    text-align: center;
+    margin-left: auto;        
+    margin-right: auto;       
+    border: 3px solid black;  
+    padding: 20px;            
+    border-radius: 10px;      
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+  .about-page {
+    width: 180px;
+    margin-left:88px;
+    margin-bottom: 50px;
+    font-size: x-small;
+
+  }
+ 
+ 
+  .about-Text {
+    width: 180px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1020px){
+   .about-page
+   {
+    margin-left: 112px;
+    width: 260px;
+    font-size: small;
+   }
+   .about-Text
+   {
+    width: 360px;
+   }
+
+    
+}
+
+@media (min-width: 1020px) and (max-width: 1020px){
+   .about-page
+   {
+    margin-left: 112px;
+    width: 360px;
+    font-size: small;
+   }
+   .about-Text
+   {
+    width: 460px;
+   }
+
+    
+}
+
+@media (min-width: 1020px) and (max-width: 1240px){
+   .about-page
+   {
+    margin-left: 260px;
+    width: 460px;
+    font-size: small;
+   }
+   .about-Text
+   {
+    width: 560px;
+   }
+
+    
+}
+
+
+
+
+    
+

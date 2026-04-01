@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAX PC</title>
+    <link rel="stylesheet" href="MAIN.css">
+</head>
+
+
+
+<header>
+  <p>
+    <a href="profile.html">
+         <img src="" alt="">
+        <p>CART</p>
+    </a>
+    
+  </p>
+  <h1>
+    MAX PC
+  </h1>
+  
+  <nav>
+    <a href="Main.html">HOME</a>
+    <a href="About.html">ABOUT</a>
+    <a href="Contact.html">CONTACT</a>
+    <label for="search">Search</label>
+    <input type="text" name="search" id="search" placeholder="Search">
+    
+  </nav>
+  
+  <!--<nav class="nav2">
+    <a href="#ASUS">ASUS</a>
+    <a href="#ABOUT">HP</a>
+    <a href="#CONTACT">MSI</a>
+    <a href="#ABOUT">ACER</a>
+    <a href="#CONTACT">LENOVO</a>
+    
+  </nav>-->
+  
+</header>
+
+
+
+
+<main>
+  <section class="filter-panel" aria-label="Product Filters">
+    <input type="checkbox" id="filter-toggle"/>
+    <label for="filter-toggle" class="filter-toggle-label" tabindex="0" aria-controls="filters" aria-expanded="false"><span class="glyphicon glyphicon-list"></span>Filter Products</label>
+    <form class="filters" id="filters">
+     
+      <fieldset>
+        <legend>Price Range</legend>
+        <label for="price-range-up-to">Up to $<span id="price-value">100</span></label>
+        <input type="range" id="price-range-up-to" name="price-range" min="0" max="100000" step="10" value="100000"
+          oninput="document.getElementById('price-value').textContent = this.value" />
+      </fieldset>
+      <a href="#" class="clear-filters" role="button">Clear</a>
+    </form>
+  </section>
+</main>
+
+
+
+
+
+<body>
+<div class="container">
+    <section class="product-card">
+    
+    <div class="Pro-1">
+      <div class="product-image-1">
+        <a href="product-1A.html"><img src="AsusTUFGamingF15FX507ZC4-HN081WGamingLaptop_MechaGrey.webp" alt="" /></a>
+      </div>
+      <br> <br>
+      <h3><a href="product-1A.html"  class="text-decor">Asus Tuf Gaming F15 Fx507vu-lp180w</a></h3>
+       <br>
+       <li class="product" data-price="10000">10,000</li>
+       <li  class="text-decor"> Ram: 16gb </li>
+        <li  class="text-decor"> RYZEN 5 </li>
+        <li  class="text-decor">STORAGE: 1TB SDD </li>
+        
+      </div>
+      </section>
+    
+    
+
+     
+     
+  <section class="product-card">     
+    <div class="Pro-2">
+     <div class="product-image-2">
+      <a href="product-2A.html"><img src="HP 14-EP0263TU (Natural Silver).webp" alt="" /></a>
+     </div>
+      <h3><a href="product-2A.html" class="text-decor">HP 14-EP0263TU (Natural Silver)</a></h3>
+     
+         <li class="product" data-price="10000">10,000</li>
+        <li  class="text-decor">Ram: 16g</li>
+        <li  class="text-decor"> CPU: INTEL I3 </li>
+        <li  class="text-decor">STORAGE:256gb</li>
+        
+      </div> 
+      
+   </section>
+  
+
+  
+
+
+
+
+
+  <section class="product-card">
+    
+      <div class="Pro-3">
+      
+      <a href="product-3B.html">  <img src="shopping.webp" alt="" /></a>
+
+        <h3><a href="product-3B.html" class="text-decor"><b> ThinkPad T14s Gen 6</b></a></h3>
+        <br>
+        <li class="product" data-price="60000">60,000</li>
+       <li  class="text-decor"> CPU:INTEL I5 </li>
+        <li  class="text-decor"> RAM: 32gb </li>
+        <li  class="text-decor">STORAGE: 512gb </li>
+        
+      </div>
+      <br>
+
+      
+  
+  </section>
+
+
+
+
+
+
+
+
+
+ <section class="product-card">
+    
+     
+
+      <div class="Pro-4" >
+      <a href="product-4B.html"><img src="MSI Codex R2 AI B2NVL5-445US PC.webp" alt="" /></a>
+      <h3><a href="product-4B.html"  class="text-decor">MSI Codex R2 AI B2NVL5-445US PC</a></h3>
+      <br>
+        <li class="product" data-price="73000">73,000</li>
+       <li  class="text-decor"> CPU: INTEL Core Ultra 5 </li>
+        <li  class="text-decor">RAM: 32gb </li>
+        <li  class="text-decor">STORAGE: 1TB </li>
+    
+      </div>
+  
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+  <section class="product-card" >
+     <div  class="Pro-5" >
+      <a href="product-5B.html"><img src="Acer TravelMAte.png" alt="" /></a>
+      
+      <h3><a href="product-5B.html"  class="text-decor">Acer TravelMate x314-51-MG 14 ́ ́</a></h3>
+       <br>
+       <li class="product" data-price="23000">23,000</li>
+       <li  class="text-decor"> CPU: INTEL I5 </li>
+        <li  class="text-decor">RAM: 16gb </li>
+        <li  class="text-decor">STORAGE: 256gb </li>
+     </div>
+      
+    
+  </section>
+
+
+
+
+
+
+<section class="product-card" >
+    <div class="Pro-6" >
+      <a href="product-6B.html"><img src="Lenovo ThinkCentre M75t Gen 5, Desktop.webp" alt="" /></a>
+      <h3><a href="product-6B.html"  class="text-decor">Lenovo ThinkCentre M75t Gen 5, Desktop</a></h3>
+     <br>
+       <li class="product" data-price="23000">23000</li>
+       <li   class="text-decor"> CPU: Ryzen 5 </li>
+        <li  class="text-decor">RAM: 8gb </li>
+        <li  class="text-decor">STORAGE: 512gb </li>
+    </div>
+  </section>
+
+
+
+
+
+  
+
+  <section class="product-card">
+     
+      <div  class="Pro-7" >
+      <a href="product-7B.html"><img src="HP 2025 Latest 15.6 FHD Business Laptop.webp" alt=""  class="product-image-1"/></a>
+      <h3><a href="product-7B.html"  class="text-decor">HP 2025 Latest 15.6 FHD Business Laptop</a></h3>
+      <br>
+       <li class="product" data-price="20000">20000</li>
+       <li  class="text-decor"> Ram: 16gb </li>
+        <li class="text-decor"> RYZEN 5 </li>
+        <li class="text-decor">STORAGE: 1TB SDD </li>
+     </div>
+    <br>
+      
+  
+  </section>
+
+
+
+
+
+
+
+
+
+ <section class="product-card">
+     
+    <br>
+      <div class="Pro-8" >
+      <a href="product-8B.html"><img src="MSI Cyborg 15 A12VF-083PH Gaming Laptop.webp" alt="" /></a>
+      <h3><a href="product-8B.html"  class="text-decor">MSI Cyborg 15 A12VF-083PH Gaming Laptop</a></h3>
+      <br>
+       <li class="product" data-price="80000">80,000</li>
+       <li  class="text-decor"> CPU: INTEL I7</li>
+        <li  class="text-decor"> RAM: 8gb </li>
+        <li  class="text-decor">STORAGE: 512gb </li>
+        <li class="text-decor">GPU: RTX 4060</li>
+        
+      </div>
+  
+  </section>
+
+
+
+
+
+
+
+  <section class="product-card">
+
+     <div  class="Pro-9" >
+      <a href="product-9B.html"><img src="ASUS E1504GA-NJ651WSM.webp" alt="" /></a>
+      <h3><a href="product-9B.html" class="text-decor">ASUS E1504GA-NJ651WSM</a></h3>
+      <br>
+        <li class="product" data-price="23000">23,000</li>
+       <li class="text-decor"> CPU: INTEL I3 </li>
+        <li  class="text-decor"> RAM: 8gb </li>
+        <li  class="text-decor">STORAGE: 512gb </li>
+     </div>
+    
+
+
+
+  </section>
+
+
+
+
+ <section class="product-card">
+
+    <div  class="Pro-10" >
+     <a href="product-10B.html"> <img src="ASUS ROG Strix GT15 G15 Intel Core i7 Gaming PC.webp" alt="" /></a>
+      <h3><a href="product-10B.html"  class="text-decor">ASUS ROG Strix GT15 G15 Intel Core i7 Gaming PC</a></h3>
+       <br>
+       <li class="product" data-price="90000">90,000</li>
+       <li  class="text-decor">CPU: INTEL I7 </li>
+        <li  class="text-decor">RAM: 62gb </li>
+        <li  class="text-decor">STORAGE: 1TB </li>
+        <li  class="text-decor">GPU: RTX 3080</li>
+      </div>
+  </section>
+
+
+
+</div>
+   <script src="SearchBar.js"></script>
+  
+</body>
+
+
+
+
+<footer>
+    2025 
+</footer>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
